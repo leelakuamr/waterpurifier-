@@ -86,204 +86,6 @@
     </div>
   </div>
 </section>
-
-<!-- ── BOOKING SECTION ── -->
-<section id="booking">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-eyebrow section-eyebrow-light"><i class="fas fa-calendar-check"></i> Quick Booking</div>
-      <h2 class="section-title section-title-light">Book a Service Instantly</h2>
-      <p class="section-subtitle section-subtitle-light">Share your location and get a technician at your doorstep within hours</p>
-      <div class="section-line"></div>
-    </div>
-    <div class="booking-wrapper">
-      <!-- Left Info -->
-      <div class="booking-info">
-        <h2>Why Book With Us?</h2>
-        <p>We make it simple — fill the form, share your location, and our WhatsApp booking goes directly to our technician. Fast, reliable, hassle-free.</p>
-        <ul class="booking-features">
-          <li><div class="fi"><i class="fas fa-bolt"></i></div> Same-day service in Korukonda, Gokavaram & Nearby Villages</li>
-          <li><div class="fi"><i class="fas fa-map-marker-alt"></i></div> Location sharing for quick technician dispatch</li>
-          <li><div class="fi"><i class="fab fa-whatsapp"></i></div> Instant WhatsApp confirmation</li>
-          <li><div class="fi"><i class="fas fa-shield-alt"></i></div> Service warranty on every visit</li>
-          <li><div class="fi"><i class="fas fa-rupee-sign"></i></div> Transparent pricing, no hidden charges</li>
-        </ul>
-        <div class="booking-img-preview">
-          <img src="image.png" alt="Technician servicing water purifier" loading="lazy" />
-        </div>
-      </div>
-      <!-- Booking Card -->
-      <div class="booking-card">
-        <div class="booking-card-title">📋 Service Booking Form</div>
-        <div class="booking-card-sub">Fill details below → Click "Book Service" → We'll reach you on WhatsApp</div>
-
-        <div class="form-row">
-          <div class="form-group">
-            <label>Your Name *</label>
-            <input type="text" id="bName" placeholder="Full Name" autocomplete="name" />
-          </div>
-          <div class="form-group">
-            <label>Phone Number *</label>
-            <input type="tel" id="bPhone" placeholder="10-digit number" autocomplete="tel" maxlength="10" />
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label>Select Service *</label>
-          <select id="bService">
-            <option value="">-- Choose a Service --</option>
-            <option value="RO Installation">🔧 RO Installation</option>
-            <option value="RO Repair">🛠️ RO Repair</option>
-            <option value="Filter Replacement">🔄 Filter Replacement</option>
-            <option value="AMC (Annual Maintenance Contract)">📋 AMC – Annual Maintenance</option>
-            <option value="TDS Water Testing">🔬 TDS Water Testing (Free)</option>
-            <option value="Emergency Service">🚨 Emergency Service</option>
-            <option value="Product Enquiry / New Purifier">💧 Product Enquiry / New Purifier</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label>Your Address</label>
-          <input type="text" id="bAddress" placeholder="House no., Street, Village/Area" autocomplete="street-address" />
-        </div>
-
-        <!-- Location Field -->
-        <div class="form-group">
-          <label>Your Location (GPS)</label>
-          <div class="location-group">
-            <input type="text" id="bLocationDisplay" placeholder="Click button to share location →" readonly />
-            <button class="btn-location" id="btnGetLocation" onclick="getLocation()">
-              <i class="fas fa-location-arrow"></i> Get My Location
-            </button>
-          </div>
-          <div class="location-status" id="locationStatus"></div>
-        </div>
-        <!-- Hidden fields for lat/lng/url -->
-        <input type="hidden" id="bLat" />
-        <input type="hidden" id="bLng" />
-        <input type="hidden" id="bLocationURL" />
-
-        <div class="form-group">
-          <label>Additional Message</label>
-          <textarea id="bMessage" placeholder="Describe your problem or any special requirements..."></textarea>
-        </div>
-
-        <button class="btn-book-main" onclick="submitBooking()">
-          <i class="fab fa-whatsapp" style="font-size:1.2rem;"></i>
-          Book Service via WhatsApp
-        </button>
-        <p class="form-note">📞 Or call directly: <a href="tel:8688321714" style="color:var(--cyan);font-weight:600;">8688321714</a> / <a href="tel:8340067679" style="color:var(--cyan);font-weight:600;">8340067679</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── SERVICES ── -->
-<section id="services" class="section-bg-light py">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-eyebrow"><i class="fas fa-tools"></i> Our Services</div>
-      <h2 class="section-title">Our Services</h2>
-      <p class="section-subtitle">Professional RO, UV &amp; UF water purifier services at your doorstep</p>
-      <div class="section-line"></div>
-    </div>
-    <div class="services-grid">
-      <div class="service-card fade-up">
-        <div class="service-img">
-          <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=500&q=75" alt="RO Water Purifier Installation" loading="lazy" />
-          <div class="service-img-overlay"></div>
-        </div>
-        <div class="service-body">
-          <div class="service-icon"><i class="fas fa-tools"></i></div>
-          <div class="service-title-te">Installation Service</div>
-          <div class="service-title-en">RO Installation</div>
-          <p class="service-desc">We install new water purifiers at your home or office. All major brands available with professional setup.</p>
-          <div class="service-price">From ₹999</div><br>
-          <a href="#booking" class="btn-book" onclick="prefillService('RO Installation')"><i class="fas fa-calendar"></i> Book Now</a>
-        </div>
-      </div>
-      <div class="service-card fade-up">
-        <div class="service-img">
-          <img src="/sevrices/image copy 7.png" alt="RO Repair Technician" loading="lazy" />
-          <div class="service-img-overlay"></div>
-        </div>
-        <div class="service-body">
-          <div class="service-icon"><i class="fas fa-wrench"></i></div>
-          <div class="service-title-te">Repair Service</div>
-          <div class="service-title-en">RO Repair</div>
-          <p class="service-desc">Is your water purifier not working? We visit your home within 24 hours and fix the issue on the spot.</p>
-          <div class="service-price">From ₹299</div><br>
-          <a href="#booking" class="btn-book" onclick="prefillService('RO Repair')"><i class="fas fa-calendar"></i> Book Now</a>
-        </div>
-      </div>
-      <div class="service-card fade-up">
-        <div class="service-img">
-          <img src="/sevrices/image.png" alt="Filter Replacement Service" loading="lazy" />
-          <div class="service-img-overlay"></div>
-        </div>
-        <div class="service-body">
-          <div class="service-icon"><i class="fas fa-filter"></i></div>
-          <div class="service-title-te">Filter Replacement</div>
-          <div class="service-title-en">Filter Replacement</div>
-          <p class="service-desc">Replace old filters, membrane cleaning, TDS level check. Complete cleaning with service kit included.</p>
-          <div class="service-price">From ₹499</div><br>
-          <a href="#booking" class="btn-book" onclick="prefillService('Filter Replacement')"><i class="fas fa-calendar"></i> Book Now</a>
-        </div>
-      </div>
-      <div class="service-card fade-up">
-        <div class="service-img">
-          <img src="/sevrices/image copy.png" alt="Annual Maintenance Contract" loading="lazy" />
-          <div class="service-img-overlay"></div>
-        </div>
-        <div class="service-body">
-          <div class="service-icon"><i class="fas fa-clipboard-check"></i></div>
-          <div class="service-title-te">Annual Maintenance (AMC)</div>
-          <div class="service-title-en">Annual Maintenance Contract</div>
-          <p class="service-desc">Year-round water quality guarantee. 4 services per year, all filters included at no extra cost.</p>
-          <div class="service-price">₹1,499/Year</div><br>
-          <a href="#booking" class="btn-book" onclick="prefillService('AMC (Annual Maintenance Contract)')"><i class="fas fa-calendar"></i> Book Now</a>
-        </div>
-      </div>
-      <div class="service-card fade-up">
-        <div class="service-img">
-          <img src="/sevrices/image copy 2.png" alt="TDS Water Testing" loading="lazy" />
-          <div class="service-img-overlay"></div>
-        </div>
-        <div class="service-body">
-          <div class="service-icon"><i class="fas fa-search"></i></div>
-          <div class="service-title-te">TDS Check-up</div>
-          <div class="service-title-en">Water TDS Testing</div>
-          <p class="service-desc">Test your water quality. We check TDS levels and provide a detailed water purity status report.</p>
-          <div class="service-price">FREE Visit</div><br>
-          <a href="#booking" class="btn-book" onclick="prefillService('TDS Water Testing')"><i class="fas fa-calendar"></i> Book Now</a>
-        </div>
-      </div>
-      <div class="service-card fade-up">
-        <div class="service-img">
-          <img src="/sevrices/image copy 3.png" alt="Emergency Service" loading="lazy" />
-          <div class="service-img-overlay"></div>
-        </div>
-        <div class="service-body">
-          <div class="service-icon"><i class="fas fa-ambulance"></i></div>
-          <div class="service-title-te">Emergency Service</div>
-          <div class="service-title-en">Emergency Service</div>
-          <p class="service-desc">In urgent situations, we reach your home within 2-4 hours. Available 7 days a week, 24 hours a day.</p>
-          <div class="service-price">Same Day</div><br>
-          <a href="tel:8688321714" class="btn-book"><i class="fas fa-phone"></i> Call Now</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── PRODUCTS ── -->
-<!-- ══════════════════════════════════════════════
-     PRODUCTS SECTION — COMPLETE WITH REAL IMAGES
-     Replace your entire #products section with this.
-     Also paste the <style> block into your main CSS,
-     and the <script> block before </body>.
-     ══════════════════════════════════════════════ -->
-
 <section id="products" class="section-bg-dark py">
 <div class="container">
 
@@ -983,6 +785,206 @@
 
 </div>
 </section>
+
+<!-- ── BOOKING SECTION ── -->
+<section id="booking">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow section-eyebrow-light"><i class="fas fa-calendar-check"></i> Quick Booking</div>
+      <h2 class="section-title section-title-light">Book a Service Instantly</h2>
+      <p class="section-subtitle section-subtitle-light">Share your location and get a technician at your doorstep within hours</p>
+      <div class="section-line"></div>
+    </div>
+    <div class="booking-wrapper">
+      <!-- Left Info -->
+      <div class="booking-info">
+        <h2>Why Book With Us?</h2>
+        <p>We make it simple — fill the form, share your location, and our WhatsApp booking goes directly to our technician. Fast, reliable, hassle-free.</p>
+        <ul class="booking-features">
+          <li><div class="fi"><i class="fas fa-bolt"></i></div> Same-day service in Korukonda, Gokavaram & Nearby Villages</li>
+          <li><div class="fi"><i class="fas fa-map-marker-alt"></i></div> Location sharing for quick technician dispatch</li>
+          <li><div class="fi"><i class="fab fa-whatsapp"></i></div> Instant WhatsApp confirmation</li>
+          <li><div class="fi"><i class="fas fa-shield-alt"></i></div> Service warranty on every visit</li>
+          <li><div class="fi"><i class="fas fa-rupee-sign"></i></div> Transparent pricing, no hidden charges</li>
+        </ul>
+        <div class="booking-img-preview">
+          <img src="image.png" alt="Technician servicing water purifier" loading="lazy" />
+        </div>
+      </div>
+      <!-- Booking Card -->
+      <div class="booking-card">
+        <div class="booking-card-title">📋 Service Booking Form</div>
+        <div class="booking-card-sub">Fill details below → Click "Book Service" → We'll reach you on WhatsApp</div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" id="bName" placeholder="Full Name" autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" id="bPhone" placeholder="10-digit number" autocomplete="tel" maxlength="10" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Select Service *</label>
+          <select id="bService">
+            <option value="">-- Choose a Service --</option>
+            <option value="RO Installation">🔧 RO Installation</option>
+            <option value="RO Repair">🛠️ RO Repair</option>
+            <option value="Filter Replacement">🔄 Filter Replacement</option>
+            <option value="AMC (Annual Maintenance Contract)">📋 AMC – Annual Maintenance</option>
+            <option value="TDS Water Testing">🔬 TDS Water Testing (Free)</option>
+            <option value="Emergency Service">🚨 Emergency Service</option>
+            <option value="Product Enquiry / New Purifier">💧 Product Enquiry / New Purifier</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Your Address</label>
+          <input type="text" id="bAddress" placeholder="House no., Street, Village/Area" autocomplete="street-address" />
+        </div>
+
+        <!-- Location Field -->
+        <div class="form-group">
+          <label>Your Location (GPS)</label>
+          <div class="location-group">
+            <input type="text" id="bLocationDisplay" placeholder="Click button to share location →" readonly />
+            <button class="btn-location" id="btnGetLocation" onclick="getLocation()">
+              <i class="fas fa-location-arrow"></i> Get My Location
+            </button>
+          </div>
+          <div class="location-status" id="locationStatus"></div>
+        </div>
+        <!-- Hidden fields for lat/lng/url -->
+        <input type="hidden" id="bLat" />
+        <input type="hidden" id="bLng" />
+        <input type="hidden" id="bLocationURL" />
+
+        <div class="form-group">
+          <label>Additional Message</label>
+          <textarea id="bMessage" placeholder="Describe your problem or any special requirements..."></textarea>
+        </div>
+
+        <button class="btn-book-main" onclick="submitBooking()">
+          <i class="fab fa-whatsapp" style="font-size:1.2rem;"></i>
+          Book Service via WhatsApp
+        </button>
+        <p class="form-note">📞 Or call directly: <a href="tel:8688321714" style="color:var(--cyan);font-weight:600;">8688321714</a> / <a href="tel:8340067679" style="color:var(--cyan);font-weight:600;">8340067679</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── SERVICES ── -->
+<section id="services" class="section-bg-light py">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow"><i class="fas fa-tools"></i> Our Services</div>
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-subtitle">Professional RO, UV &amp; UF water purifier services at your doorstep</p>
+      <div class="section-line"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-img">
+          <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=500&q=75" alt="RO Water Purifier Installation" loading="lazy" />
+          <div class="service-img-overlay"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-tools"></i></div>
+          <div class="service-title-te">Installation Service</div>
+          <div class="service-title-en">RO Installation</div>
+          <p class="service-desc">We install new water purifiers at your home or office. All major brands available with professional setup.</p>
+          <div class="service-price">From ₹999</div><br>
+          <a href="#booking" class="btn-book" onclick="prefillService('RO Installation')"><i class="fas fa-calendar"></i> Book Now</a>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-img">
+          <img src="/sevrices/image copy 7.png" alt="RO Repair Technician" loading="lazy" />
+          <div class="service-img-overlay"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-wrench"></i></div>
+          <div class="service-title-te">Repair Service</div>
+          <div class="service-title-en">RO Repair</div>
+          <p class="service-desc">Is your water purifier not working? We visit your home within 24 hours and fix the issue on the spot.</p>
+          <div class="service-price">From ₹299</div><br>
+          <a href="#booking" class="btn-book" onclick="prefillService('RO Repair')"><i class="fas fa-calendar"></i> Book Now</a>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-img">
+          <img src="/sevrices/image.png" alt="Filter Replacement Service" loading="lazy" />
+          <div class="service-img-overlay"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-filter"></i></div>
+          <div class="service-title-te">Filter Replacement</div>
+          <div class="service-title-en">Filter Replacement</div>
+          <p class="service-desc">Replace old filters, membrane cleaning, TDS level check. Complete cleaning with service kit included.</p>
+          <div class="service-price">From ₹499</div><br>
+          <a href="#booking" class="btn-book" onclick="prefillService('Filter Replacement')"><i class="fas fa-calendar"></i> Book Now</a>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-img">
+          <img src="/sevrices/image copy.png" alt="Annual Maintenance Contract" loading="lazy" />
+          <div class="service-img-overlay"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-clipboard-check"></i></div>
+          <div class="service-title-te">Annual Maintenance (AMC)</div>
+          <div class="service-title-en">Annual Maintenance Contract</div>
+          <p class="service-desc">Year-round water quality guarantee. 4 services per year, all filters included at no extra cost.</p>
+          <div class="service-price">₹1,499/Year</div><br>
+          <a href="#booking" class="btn-book" onclick="prefillService('AMC (Annual Maintenance Contract)')"><i class="fas fa-calendar"></i> Book Now</a>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-img">
+          <img src="/sevrices/image copy 2.png" alt="TDS Water Testing" loading="lazy" />
+          <div class="service-img-overlay"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-search"></i></div>
+          <div class="service-title-te">TDS Check-up</div>
+          <div class="service-title-en">Water TDS Testing</div>
+          <p class="service-desc">Test your water quality. We check TDS levels and provide a detailed water purity status report.</p>
+          <div class="service-price">FREE Visit</div><br>
+          <a href="#booking" class="btn-book" onclick="prefillService('TDS Water Testing')"><i class="fas fa-calendar"></i> Book Now</a>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-img">
+          <img src="/sevrices/image copy 3.png" alt="Emergency Service" loading="lazy" />
+          <div class="service-img-overlay"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-ambulance"></i></div>
+          <div class="service-title-te">Emergency Service</div>
+          <div class="service-title-en">Emergency Service</div>
+          <p class="service-desc">In urgent situations, we reach your home within 2-4 hours. Available 7 days a week, 24 hours a day.</p>
+          <div class="service-price">Same Day</div><br>
+          <a href="tel:8688321714" class="btn-book"><i class="fas fa-phone"></i> Call Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PRODUCTS ── -->
+<!-- ══════════════════════════════════════════════
+     PRODUCTS SECTION — COMPLETE WITH REAL IMAGES
+     Replace your entire #products section with this.
+     Also paste the <style> block into your main CSS,
+     and the <script> block before </body>.
+     ══════════════════════════════════════════════ -->
+
+
 
 <!-- ══ ADD THIS CSS inside your <style> block ══ -->
 <style id="products-css">
